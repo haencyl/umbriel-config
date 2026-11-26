@@ -8,9 +8,9 @@
 "XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
-"Mod+adiaeresis" = "spawn /home/haencyl/.local/bin/soft-dim down"
-"Mod+udiaeresis" = "spawn /home/haencyl/.local/bin/soft-dim up"
-"Mod+Ctrl+udiaeresis" = { action = "spawn /home/haencyl/.local/bin/soft-dim reset", repeat = false }
+"Mod+adiaeresis" = "spawn ~/.config/umbriel/scripts/soft-dim down"
+"Mod+udiaeresis" = "spawn ~/.config/umbriel/scripts/soft-dim up"
+"Mod+Ctrl+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim reset", repeat = false }
 "XF86Launch8" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
