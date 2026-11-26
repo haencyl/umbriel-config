@@ -11,7 +11,7 @@
 "Mod+adiaeresis" = "spawn ~/.config/umbriel/scripts/soft-dim down"
 "Mod+udiaeresis" = "spawn ~/.config/umbriel/scripts/soft-dim up"
 "Mod+Ctrl+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim reset", repeat = false }
-"XF86Launch8" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true, repeat = false }
+"XF86Launch8" = { action = "spawn noctalia msg mic-mute", allow_when_locked = false, repeat = false }
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
