@@ -1,0 +1,18 @@
+[layout]
+mode = "dwindle"
+
+[workspaces]
+back_and_forth = true
+
+[output.DP-1]
+mode = "1920x1080@50"
+position = [0, 0]
+scale = 1.0
+workspaces = 5
+
+[output.DP-2]
+mode = "2560x1440@280"
+position = [1920, 0]
+scale = 1.25
+focus_at_startup = true
+workspaces = 5

@@ -1,0 +1,14 @@
+[keybinds]
+"Mod+Return" = { action = "spawn kitty", repeat = false }
+"Mod+E" = { action = "spawn strata", repeat = false }
+"Mod+W" = { action = "spawn brave-origin-nightly", repeat = false }
+"Mod+Shift+W" = { action = "spawn brave-origin-nightly --incognito", repeat = false }
+"Mod+N" = { action = "spawn zeditor", repeat = false }
+"Mod+M" = { action = "spawn spotify", allow_when_locked = true, repeat = false }
+"Ctrl+Shift+Escape" = { action = "spawn kitty --class btop-monitor -e btop", repeat = false }
+"Mod+Ctrl+Q" = { action = "session-quit", repeat = false }
+"Mod+Shift+L" = { action = "spawn noctalia msg session lock", repeat = false }
+"Mod+Shift+C" = { action = "config-reload", repeat = false }
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+D" = { action = "dpms-off", repeat = false }
+"Mod+Shift+P" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }

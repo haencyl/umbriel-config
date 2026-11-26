@@ -1,0 +1,74 @@
+[appearance]
+prefer_no_csd = true
+border_width = 3
+corner_radius = 20
+drag_opacity = 0.75
+opaque_fullscreen = true
+
+[appearance.blur]
+radius = 3
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 24
+hide_when_typing = true
+hide_timeout_ms = 3000
+follows_focus = true
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false
+
+[animation]
+enabled = true
+duration_ms = 250
+curve = "easeout"
+
+[animation.windows_in]
+enabled = true
+curve = "easeout"
+duration_ms = 800
+effect = "blob"
+
+[animation.windows_out]
+enabled = true
+curve = "easeout"
+duration_ms = 800
+effect = "blob"
+
+[animation.windows_resize]
+enabled = true
+curve = "spring:1,900"
+
+[animation.windows_opacity]
+enabled = true
+curve = "spring:1,900"
+
+[animation.workspaces]
+style = "reveal"
+effect = "blob_workspace"
+enabled = true
+duration_ms = 800
+curve = "easeout"
+
+[animation.overview]
+enabled = true
+curve = "spring:1,800"
+workspace_curve = "spring:1,1000"
+
+[animation.scratchpad]
+enabled = true
+curve = "spring:1,800"
+dim = 0.8
+blur = false
+
+[animation.dialogs]
+enabled = true
+dim = 0.3
+
+[animation.dim_unfocused]
+enabled = false
+dim = 0.0
+
+[animation.layers]
+enabled = false

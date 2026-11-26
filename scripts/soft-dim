@@ -1,0 +1,29 @@
+#!/bin/sh
+# Used to "soft-dim" my screens via an overlay
+# to reach brightness values below monitor minimum
+set -u
+
+step=0.05
+
+case "${1:-}" in
+  up|down|reset) ;;
+  *) echo "usage: soft-dim up|down|reset" >&2; exit 2 ;;
+esac
+
+if [ "${1:-}" = "reset" ]; then
+  new=1.0
+else
+  cur=$(busctl --user get-property rs.wl-gammarelay / rs.wl.gammarelay Brightness 2>/dev/null | awk '{print $2}')
+  [ -n "${cur:-}" ] || exit 0
+  new=$(awk -v c="$cur" -v d="$step" -v dir="$1" 'BEGIN {
+    v = (dir == "up") ? c + d : c - d
+    if (v < 0.10) v = 0.10
+    if (v > 1.00) v = 1.00
+    printf "%.2f", v
+  }')
+fi
+
+busctl --user set-property rs.wl-gammarelay / rs.wl.gammarelay Brightness d "$new" >/dev/null 2>&1 || exit 0
+
+pct=$(awk -v v="$new" 'BEGIN { printf "%d", v * 100 }')
+noctalia msg brightness-osd "$pct" >/dev/null 2>&1 || true

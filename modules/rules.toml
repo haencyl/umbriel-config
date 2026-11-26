@@ -1,0 +1,34 @@
+[[window_rule]]
+blur = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1420, height = 900 }
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+[[window_rule]]
+match.title = "^(Picture-in-Picture|Picture in picture)$"
+default_floating = true
+default_maximize = false
+default_position = { x = 20, y = 20, anchor = "bottom_right" }
+
+[[window_rule]]
+match.app_id = "^steam$"
+default_floating = true
+default_floating_size_px = { width = 500, height = 800 }
+
+[[window_rule]]
+match.app_id = "^steam$"
+match.title = "^(Steam)$"
+default_floating = true
+default_floating_size_px = { width = 1420, height = 800 }
+
+[[window_rule]]
+match.app_id = "^btop-monitor$"
+default_floating = true
+default_floating_size_px = { width = 1420, height = 800 }

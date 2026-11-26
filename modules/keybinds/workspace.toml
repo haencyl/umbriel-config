@@ -1,0 +1,11 @@
+[keybinds]
+"Mod+1" = { action = "workspace-switch 1", repeat = false }
+"Mod+2" = { action = "workspace-switch 2", repeat = false }
+"Mod+3" = { action = "workspace-switch 3", repeat = false }
+"Mod+4" = { action = "workspace-switch 4", repeat = false }
+"Mod+5" = { action = "workspace-switch 5", repeat = false }
+"Mod+Shift+1" = { action = "window-move-to-workspace-silent 1", repeat = false }
+"Mod+Shift+2" = { action = "window-move-to-workspace-silent 2", repeat = false }
+"Mod+Shift+3" = { action = "window-move-to-workspace-silent 3", repeat = false }
+"Mod+Shift+4" = { action = "window-move-to-workspace-silent 4", repeat = false }
+"Mod+Shift+5" = { action = "window-move-to-workspace-silent 5", repeat = false }
