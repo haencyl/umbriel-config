@@ -11,8 +11,8 @@ files = [
   "modules/layout.toml",
   "modules/rules.toml",
   "modules/hot-corners.toml",
-  "/home/haencyl/.config/umbriel/effects/animation/blob/effect.toml",
-  "/home/haencyl/.config/umbriel/effects/animation/blob_workspace/effect.toml",
+  "~/.config/umbriel/effects/animation/blob/effect.toml",
+  "~/.config/umbriel/effects/animation/blob_workspace/effect.toml",
 ]
 
 [include.optional]
