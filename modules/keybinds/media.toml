@@ -21,3 +21,4 @@
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 "Alt+Print" = { action = "spawn noctalia msg screenshot-fullscreen all", repeat = false }
+"Mod+Print" = { action = "spawn pkill hyprpicker || hyprpicker | wl-copy", repeat = false }
