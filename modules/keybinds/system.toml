@@ -3,6 +3,9 @@
 "Mod+Ctrl+Q" = { action = "session-quit", repeat = false }
 "Mod+Shift+L" = { action = "spawn noctalia msg session lock", repeat = false }
 
+# Settings
+"Mod+I" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+
 # Config reloading
 "Mod+Shift+C" = { action = "config-reload", repeat = false }
 
