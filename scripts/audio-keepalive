@@ -1,4 +1,4 @@
 #!/bin/bash
-# Used to always keep a SoX playback open sodiscord streams
+# Used to always keep a SoX playback open so discord streams
 # keep getting audio from browsers and other sources
 play -q -n -c 2 synth sin 0 vol 0 &
