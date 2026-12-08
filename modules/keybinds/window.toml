@@ -39,5 +39,3 @@
 "Mod+Alt+Left" = "output-focus-left"
 "Mod+Alt+Right" = "output-focus-right"
 "Mod+Shift+M" = "window-move-to-output-next"
-"Mod+Ctrl+Page_Up" = "workspace-move-to-output-previous"
-"Mod+Ctrl+Page_Down" = "workspace-move-to-output-next"
