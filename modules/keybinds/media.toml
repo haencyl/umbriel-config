@@ -16,7 +16,7 @@
 "Mod+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim up", allow_when_locked = true }
 "Mod+Ctrl+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim reset", allow_when_locked = true, repeat = false }
 
-# Screenshots
+# Screenshots & utility
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
