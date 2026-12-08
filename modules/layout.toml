@@ -16,3 +16,10 @@ position = [1920, 0]
 scale = 1.25
 focus_at_startup = true
 workspaces = 5
+
+[[workspace]]
+name = "G"
+home_output = "DP-2"
+persistent = false
+order = 0
+layout.mode = "dwindle"

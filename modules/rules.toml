@@ -32,3 +32,11 @@ default_floating_size_px = { width = 1420, height = 800 }
 match.app_id = "^btop-monitor$"
 default_floating = true
 default_floating_size_px = { width = 1420, height = 800 }
+
+[[window_rule]]
+match.content_type = "game"
+default_workspace = "G"
+
+[[window_rule]]
+match.app_id = "^steam_app_"
+default_workspace = "G"

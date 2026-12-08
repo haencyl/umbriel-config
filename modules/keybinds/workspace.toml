@@ -9,3 +9,5 @@
 "Mod+Shift+3" = { action = "window-move-to-workspace-silent --index 3", repeat = false }
 "Mod+Shift+4" = { action = "window-move-to-workspace-silent --index 4", repeat = false }
 "Mod+Shift+5" = { action = "window-move-to-workspace-silent --index 5", repeat = false }
+"Mod+G" = { action = "workspace-switch G", repeat = false }
+"Mod+Shift+G" = { action = "window-move-to-workspace G --create", repeat = false }
