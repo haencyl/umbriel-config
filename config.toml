@@ -2,14 +2,17 @@
 files = [
   "modules/env.toml",
   "modules/appearance.toml",
+  "modules/input.toml",
+  "modules/animation.toml",
+  "modules/layout.toml",
+  "modules/rules.toml",
   "modules/keybinds/apps.toml",
+  "modules/keybinds/system.toml",
   "modules/keybinds/launch.toml",
   "modules/keybinds/media.toml",
   "modules/keybinds/window.toml",
   "modules/keybinds/workspace.toml",
   "modules/keybinds/scratchpad.toml",
-  "modules/layout.toml",
-  "modules/rules.toml",
   "modules/hot-corners.toml",
   "~/.config/umbriel/effects/animation/blob/effect.toml",
   "~/.config/umbriel/effects/animation/blob_workspace/effect.toml",
@@ -28,16 +31,16 @@ autostart = [
   "openrgb -p 'main' --startminimized",
   "~/.config/umbriel/scripts/audio-keepalive",
 ]
+
 mod_key = "Super"
+show_cheatsheet = false
+
 xwayland = true
 xwayland_native_resolution = true
 xwayland_xsettings = true
 xwayland_primary_output = "DP-2"
 nvidia_sync_workaround = true
-show_cheatsheet = false
+
 focus_on_activate = false
 attach_modal_dialogs = true
 honor_restored_maximize = false
-
-[input.keyboard]
-numlock_toggle = true

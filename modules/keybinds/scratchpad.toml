@@ -1,4 +1,5 @@
 [keybinds]
+# Scratchpad
 "Mod+S" = "scratchpad-toggle"
 "Mod+Shift+S" = { action = "window-move-to-scratchpad", repeat = false }
 "Mod+Ctrl+S" = { action = "window-restore-from-scratchpad", repeat = false }

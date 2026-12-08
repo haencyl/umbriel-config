@@ -1,0 +1,12 @@
+[keybinds]
+# Quit & lock
+"Mod+Ctrl+Q" = { action = "session-quit", repeat = false }
+"Mod+Shift+L" = { action = "spawn noctalia msg session lock", repeat = false }
+
+# Config reloading
+"Mod+Shift+C" = { action = "config-reload", repeat = false }
+
+# Presentation & power
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+D" = { action = "dpms-off", repeat = false }
+"Mod+Shift+P" = { action = "spawn noctalia msg caffeine-toggle", repeat = false }

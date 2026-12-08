@@ -1,0 +1,13 @@
+[input.keyboard]
+numlock_toggle = true
+
+[input.cursor]
+theme = "Bibata-Modern-Classic"
+size = 24
+hide_when_typing = true
+hide_timeout_ms = 3000
+follows_focus = true
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false

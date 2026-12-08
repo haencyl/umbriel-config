@@ -1,8 +1,11 @@
 [keybinds]
+# Noctalia panels
 "Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
 "Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
 "Mod+A" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
 "Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+Period" = { action = "spawn noctalia msg panel-toggle launcher /emo", repeat = false }
+
+# Overview & cheatsheet
 "Mod+Tab" = { action = "overview-toggle", release = "overview-close", repeat = false }
 "Mod+Shift+H" = { action = "cheatsheet-toggle", repeat = false }

@@ -4,12 +4,14 @@ mode = "dwindle"
 [workspaces]
 back_and_forth = true
 
+# Secondary left screen
 [output.DP-1]
 mode = "1920x1080@50"
 position = [0, 0]
 scale = 1.0
 workspaces = 5
 
+# Primary right screen
 [output.DP-2]
 mode = "2560x1440@280"
 position = [1920, 0]

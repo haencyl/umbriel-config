@@ -1,33 +1,43 @@
 [keybinds]
+# Close & window state
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
-"Mod+R" = "window-cycle-primary-extent"
-"Mod+Shift+R" = "window-cycle-primary-extent-back"
-"Mod+Shift+M" = "window-move-to-output-next"
+"Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
 
-"Alt+Tab" = { action = "spawn noctalia msg window-switcher hold current", repeat = false }
-"Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold current reverse", repeat = false }
+# Directional focus
 "Mod+Left" = "window-focus-left"
 "Mod+Down" = "window-focus-down"
 "Mod+Up" = "window-focus-up"
 "Mod+Right" = "window-focus-right"
+
+# Move windows & columns
 "Mod+Shift+Left" = "column-move-left"
 "Mod+Shift+Down" = "window-move-down"
 "Mod+Shift+Up" = "window-move-up"
 "Mod+Shift+Right" = "column-move-right"
-"Mod+WheelUp" = "workspace-previous"
-"Mod+WheelDown" = "workspace-next"
-"Mod+Ctrl+F" = { action = "window-toggle-maximize", repeat = false }
-"Mod+Shift+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
-"Mod+Alt+Left" = "output-focus-left"
-"Mod+Alt+Right" = "output-focus-right"
-"Mod+Ctrl+Page_Up" = "workspace-move-to-output-previous"
-"Mod+Ctrl+Page_Down" = "workspace-move-to-output-next"
+
+# Swap tiled neighbors
 "Mod+Ctrl+Left" = "window-swap-left"
 "Mod+Ctrl+Right" = "window-swap-right"
 "Mod+Ctrl+Up" = "window-swap-up"
 "Mod+Ctrl+Down" = "window-swap-down"
+
+# Layout & resize
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
 "Mod+Alt+T" = { action = "layout-toggle-split", repeat = false }
 "Mod+Ctrl+Tab" = { action = "window-focus-last", repeat = false }
+
+# Window switcher
+"Alt+Tab" = { action = "spawn noctalia msg window-switcher hold current", repeat = false }
+"Alt+Shift+Tab" = { action = "spawn noctalia msg window-switcher hold current reverse", repeat = false }
+
+# Outputs
+"Mod+Alt+Left" = "output-focus-left"
+"Mod+Alt+Right" = "output-focus-right"
+"Mod+Shift+M" = "window-move-to-output-next"
+"Mod+Ctrl+Page_Up" = "workspace-move-to-output-previous"
+"Mod+Ctrl+Page_Down" = "workspace-move-to-output-next"

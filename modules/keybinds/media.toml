@@ -1,4 +1,5 @@
 [keybinds]
+# Audio
 "XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
 "XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
@@ -6,12 +7,16 @@
 "XF86AudioPause" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
 "XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
 "XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86Launch8" = { action = "spawn noctalia msg mic-mute", allow_when_locked = false, repeat = false }
+
+# Screen brightness & dimming
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
 "Mod+adiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim down", allow_when_locked = true }
 "Mod+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim up", allow_when_locked = true }
 "Mod+Ctrl+udiaeresis" = { action = "spawn ~/.config/umbriel/scripts/soft-dim reset", allow_when_locked = true, repeat = false }
-"XF86Launch8" = { action = "spawn noctalia msg mic-mute", allow_when_locked = false, repeat = false }
+
+# Screenshots
 "Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
 "Shift+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
