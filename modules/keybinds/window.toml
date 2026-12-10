@@ -1,6 +1,7 @@
 [keybinds]
 # Close & window state
 "Mod+Q" = { action = "window-close", repeat = false }
+"Mod+Shift+Q" = { action = "window-kill", repeat = false }
 "Mod+T" = { action = "window-toggle-floating", repeat = false }
 "Mod+P" = { action = "window-toggle-pinned", repeat = false }
 "Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
