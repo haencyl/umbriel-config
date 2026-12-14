@@ -1,9 +1,6 @@
 [layout]
 mode = "dwindle"
 
-[workspaces]
-back_and_forth = true
-
 # Secondary left screen
 [output.DP-1]
 mode = "1920x1080@50"
