@@ -15,3 +15,6 @@
 
 # System monitor
 "Ctrl+Shift+Escape" = { action = "spawn kitty --class btop-monitor -e btop", repeat = false }
+
+# Speech to text
+"Mod+dead_circumflex" = { action = "spawn voxtype record toggle", repeat = false }
